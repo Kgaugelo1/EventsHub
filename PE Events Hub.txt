@@ -1,0 +1,44 @@
+PE Events Hub
+
+
+1. Navigation Buttons
+
+Let users quickly access the main features of your app:
+
+Browse Events → see a list of upcoming events.
+
+My Bookings → view events they’ve booked.
+
+Favorites → saved events.
+
+Contact Us → reach event organizers.
+
+
+2. Search Bar (Events/Places)
+
+Add a search bar so users can look for events, venues, or categories (music, sports, business, etc.).
+
+
+3. Featured Events Section
+
+Show a few highlighted or upcoming events on the info page with images, dates, and “View More” buttons.
+
+
+4. User Account Options
+
+logins:
+
+Sign In / Sign Up
+
+Profile Settings
+
+
+5. Quick Actions
+
+Share App (invite friends to join events)
+
+Notifications (turn on event reminders)
+
+Location-Based Events (events near me using Maps API)
+
+
